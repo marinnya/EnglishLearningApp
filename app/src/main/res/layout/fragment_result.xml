@@ -1,0 +1,72 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="24dp"
+    android:paddingTop="20dp"
+    android:background="@android:color/white">
+
+    <!-- КАРТИНКА -->
+    <ImageView
+        android:id="@+id/resultImage"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_marginBottom="0dp"
+        android:contentDescription="Result image"/>
+
+    <!-- ЗАГОЛОВОК -->
+    <TextView
+        android:text="Результаты"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- ПРОЦЕНТ -->
+    <TextView
+        android:id="@+id/resultPercent"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- СПИСОК ЗАДАНИЙ -->
+    <LinearLayout
+        android:id="@+id/tasksContainer"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- КНОПКА ПОВТОРА -->
+    <Button
+        android:id="@+id/btnRepeat"
+        android:text="Повторить курс"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/button_next"
+        app:cornerRadius="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- КНОПКА НА ГЛАВНУЮ -->
+    <Button
+        android:id="@+id/btnHome"
+        android:text="На главную"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        app:cornerRadius="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"/>
+
+</LinearLayout>

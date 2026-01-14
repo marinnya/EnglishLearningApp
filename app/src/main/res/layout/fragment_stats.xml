@@ -1,0 +1,98 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp"
+        android:paddingTop="86dp">
+
+        <!-- КУБОК -->
+        <ImageView
+            android:id="@+id/trophyImage"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/ic_trophy"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ЛУЧШИЙ РЕЗУЛЬТАТ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Лучший результат"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- УРОВЕНЬ -->
+        <TextView
+            android:id="@+id/levelText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Beginner"
+            android:textSize="16sp"
+            android:textColor="@color/blue_main"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- ПРОЦЕНТ -->
+        <TextView
+            android:id="@+id/bestPercentText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="90%"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="@color/blue_main"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- РЕЖИМ -->
+        <TextView
+            android:id="@+id/bestModeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="в режиме &quot;Марафон&quot;"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- ПОСЛЕДНИЕ РЕЗУЛЬТАТЫ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Последние результаты:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 2 И 3 РЕЗУЛЬТАТ -->
+        <LinearLayout
+            android:id="@+id/otherResultsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <!-- КНОПКА -->
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="На главную"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/blue_main"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="76dp"/>
+
+
+    </LinearLayout>
+</ScrollView>

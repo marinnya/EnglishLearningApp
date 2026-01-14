@@ -1,0 +1,99 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:background="@android:color/white"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="24dp"
+    android:paddingTop="86dp">
+
+    <!--кнопка назад-->
+    <ImageButton
+        android:id="@+id/btnBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="0dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="Назад"
+        android:tint="@android:color/black"
+        android:layout_gravity="start"/>
+
+    <!-- КАРТИНКА -->
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/matching_pazzle"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="Sentence task"/>
+
+    <!-- ЗАГОЛОВОК -->
+    <TextView
+        android:text="Соедините английские слова с их переводом:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+    <!-- КОНТЕЙНЕРЫ ДЛЯ СЛОВ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="64dp">   <!-- раньше было 32dp -->
+
+        <LinearLayout
+            android:id="@+id/englishContainer"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <LinearLayout
+            android:id="@+id/russianContainer"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </LinearLayout>
+
+
+
+
+    <!-- КНОПКА ПРОВЕРКИ -->
+    <Button
+        android:id="@+id/btnCheck"
+        android:text="Ответить"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/button_next"
+        app:cornerRadius="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- КНОПКА ДАЛЬШЕ -->
+    <Button
+        android:id="@+id/btnNext"
+        android:text="Дальше"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/button_next"
+        app:cornerRadius="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:visibility="gone"/>
+</LinearLayout>

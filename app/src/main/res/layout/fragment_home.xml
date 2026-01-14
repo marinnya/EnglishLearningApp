@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- КАРТИНКА СВЕРХУ -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/english"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="English"/>
+
+        <!-- ВЫБОР УРОВНЯ -->
+        <TextView
+            android:text="Выберите уровень:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupLevel"
+            android:orientation="horizontal"
+            android:layout_marginBottom="32dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbEasy"
+                android:text="A1–A2"
+                style="@style/BlueRadioButton"
+                />
+
+
+            <RadioButton
+                android:id="@+id/rbMedium"
+                android:text="B1–B2"
+                style="@style/BlueRadioButton"
+                android:layout_marginStart="24dp"/>
+
+            <RadioButton
+                android:id="@+id/rbHard"
+                android:text="C1–C2"
+                style="@style/BlueRadioButton"
+                android:layout_marginStart="24dp"/>
+        </RadioGroup>
+
+        <!-- КНОПКИ ЗАДАНИЙ -->
+        <Button
+            android:id="@+id/btnYesNo"
+            android:text="Да / Нет"
+            app:cornerRadius="14dp"
+            android:textSize="18sp"
+            style="@style/MainButton"
+            android:layout_height="62dp"/>
+
+        <Button
+            android:id="@+id/btnMatching"
+            android:text="Сопоставление"
+            app:cornerRadius="14dp"
+            android:textSize="18sp"
+            style="@style/MainButton"
+            android:layout_height="62dp"/>
+
+        <Button
+            android:id="@+id/btnSentence"
+            android:text="Предложения"
+            app:cornerRadius="14dp"
+            android:textSize="18sp"
+            style="@style/MainButton"
+            android:layout_height="62dp"/>
+
+        <Button
+            android:id="@+id/btnMarathon"
+            android:text="Марафон"
+            app:cornerRadius="14dp"
+            android:textSize="18sp"
+            style="@style/MainButton"
+            android:layout_height="62dp"/>
+
+        <!-- ОТСТУП ПЕРЕД СТАТИСТИКОЙ -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <!-- СТАТИСТИКА -->
+        <Button
+            android:id="@+id/btnStats"
+            android:text="Статистика"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/button_next"
+            app:cornerRadius="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"/>
+
+    </LinearLayout>
+</ScrollView>

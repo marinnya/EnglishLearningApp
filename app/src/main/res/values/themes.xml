@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.EnglishLearningApp1"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- ГЛАВНЫЙ СИНИЙ ВМЕСТО ФИОЛЕТОВОГО -->
+        <item name="colorPrimary">#016FFF</item>
+        <item name="colorPrimaryContainer">#016FFF</item>
+
+        <!-- Цвет элементов внутри (радио, иконки) -->
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Вторичный цвет (тоже синий, чтобы не лез фиолетовый) -->
+        <item name="colorSecondary">#016FFF</item>
+
+    </style>
+
+    <style name="Theme.EnglishLearningApp1"
+        parent="Base.Theme.EnglishLearningApp1" />
+
+</resources>

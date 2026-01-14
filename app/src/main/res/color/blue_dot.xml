@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Checked -->
+    <item android:color="#016FFF" android:state_checked="true"/>
+    <!-- Unchecked -->
+    <item android:color="#AAAAAA"/> <!-- цвет кружка, но точка не отображается -->
+</selector>
